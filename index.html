@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ಕಲ್ಪತರು ದಿನ - ಜನವರಿ 1</title>
 
+<!-- WhatsApp / Social Preview -->
+<meta property="og:title" content="ಕಲ್ಪತರು ದಿನ - ಜನವರಿ 1, 2027">
+<meta property="og:description" content="ನಿಮ್ಮೆಲ್ಲರ ಚೈತನ್ಯ ಜಾಗೃತವಾಗಲಿ! ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ದಿವ್ಯ ಕೃಪೆ ನಿಮ್ಮೆಲ್ಲರ ಮೇಲಿರಲಿ.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kalpataru-day.vercel.app/">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 
@@ -167,21 +173,16 @@ button:active{transform:scale(.97)}
 </div>
 
 <script>
-const pageURL = "https://kalpataru-day.vercel.app";
+const pageURL = "https://kalpataru-day.vercel.app/";
 
 const message =
 "✦ *ಕಲ್ಪತರು ದಿನ - ಜನವರಿ 1, 2027* ✦\n" +
-"*ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರು*\n" +
-"ಜನವರಿ ಒಂದರಂದು ಭಕ್ತರನ್ನು ಅನುಗ್ರಹಿಸಿದ ದಿನ\n\n" +
-"ನೂತನ ಕ್ಯಾಲೆಂಡರ್ ವರ್ಷದ ಶುಭಾಶಯಗಳು\n\n" +
 "*তোমাদের চৈতন্য হোক!*\n" +
 "*ನಿಮ್ಮೆಲ್ಲರ ಚೈತನ್ಯ ಜಾಗೃತವಾಗಲಿ!*\n\n" +
-"ಈ ಪವಿತ್ರ ಕಲ್ಪತರು ದಿನದಂದು ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ದಿವ್ಯ ಕೃಪೆ ನಿಮ್ಮೆಲ್ಲರ ಮೇಲಿರಲಿ.\n\n" +
-"ನಿಮ್ಮೆಲ್ಲರ ಇಷ್ಟಾರ್ಥಗಳು ಈಡೇರಲಿ. ಜೀವನದಲ್ಲಿ ಶಾಂತಿ, ಭಕ್ತಿ, ಜ್ಞಾನ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಗತಿ ದೊರೆಯಲಿ.\n\n" +
-"ಜನವರಿ 1, 2027\n" +
-"*ಕಲ್ಪತರು ದಿನ*\n\n" +
+"ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ದಿವ್ಯ ಕೃಪೆ ಎಲ್ಲರ ಮೇಲಿರಲಿ.\n" +
+"ನಿಮ್ಮೆಲ್ಲರ ಇಷ್ಟಾರ್ಥಗಳು ಈಡೇರಲಿ.\n\n" +
 "ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಶರಣಂ\n" +
-"sunilvodaidea@gmail.com";
+pageURL;
 
 function shareWA(){
   window.open(
@@ -203,7 +204,7 @@ function shareFB(){
 async function shareInsta(){
   try{
     await navigator.clipboard.writeText(message);
-    alert("ಸಂದೇಶ ಕಾಪಿಯಾಗಿದೆ. Instagram ತೆರೆದು Paste ಮಾಡಿ.");
+    alert("ಸಂದೇಶ ಮತ್ತು ಲಿಂಕ್ ಕಾಪಿಯಾಗಿದೆ. Instagram ತೆರೆದು Paste ಮಾಡಿ.");
     window.open("https://www.instagram.com/", "_blank", "noopener,noreferrer");
   }catch(e){
     prompt("ಈ ಸಂದೇಶವನ್ನು ಕಾಪಿ ಮಾಡಿ:", message);
@@ -215,7 +216,8 @@ async function shareAll(){
     try{
       await navigator.share({
         title: "ಕಲ್ಪತರು ದಿನ - ಜನವರಿ 1",
-        text: message
+        text: message,
+        url: pageURL
       });
       return;
     }catch(e){}
