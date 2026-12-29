@@ -5,14 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ಕಲ್ಪತರು ದಿನ - 1-1-2027</title>
 
-<!-- WhatsApp / Social Media Preview (ನಿಮ್ಮ ಲೈವ್ ಡೊಮೇನ್ ಬದಲಿಸಿ) -->
-<meta property="og:title" content="ಕಲ್ಪತರು ದಿನ - 1-1-2027">
-<meta property="og:description" content="ನಿಮ್ಮೆಲ್ಲಾ ಇಷ್ಟಾರ್ಥಗಳು ಈಡೇರಲಿ ಎಂದು ಭಕ್ತರಿಗೆ ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರು ಅನುಗ್ರಹ ಮಾಡಿದ ದಿನ. — ಚಿನ್ವತ (ಸುನಿಲ್)">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://ನಿಮ್ಮ-ಸೈಟ್-ಲಿಂಕ್/ramakrishna.jpg">
-<meta property="og:image:width" content="600">
-<meta property="og:image:height" content="800">
-
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 
@@ -126,8 +118,8 @@ h2{
 .share-btn{
   border:0;
   border-radius:12px;
-  padding:13px 10px;
-  color:#fff;
+  padding:12px 10px;
+  color:#fff !important;
   font-weight:bold;
   font-size:16px;
   cursor:pointer;
@@ -136,29 +128,16 @@ h2{
   align-items:center;
   justify-content:center;
   gap:8px;
+  margin:0 !important;
+  max-width:none !important;
 }
 
 .share-btn.wa{
-  background:#22c55e;
-  border:2px solid #f59e0b;
+  background:#22c55e !important;
 }
 
 .share-btn.fb{
-  background:#1877f2;
-}
-
-.share-btn.ig{
-  background:linear-gradient(90deg,#c026d3,#db2777);
-}
-
-.share-btn.native{
-  background:#ea580c;
-}
-
-@media (max-width:480px){
-  .share-box{
-    grid-template-columns:1fr;
-  }
+  background:#1877f2 !important;
 }
 </style>
 </head>
@@ -171,93 +150,5 @@ h2{
     <h2>KALPATARU DAY 1-1-2027</h2>
   </div>
 
-  <!-- GitHub / Vercel root ನಲ್ಲಿ ramakrishna.jpg ಇಡಿ -->
-  <img class="photo" src="/ramakrishna.jpg" alt="Sri Ramakrishna Paramahamsa">
-
-  <div style="margin-bottom:14px">
-    <div class="quote">
-      ನಿಮ್ಮೆಲ್ಲಾ ಇಷ್ಟಾರ್ಥಗಳು ಈಡೇರಲಿ ಎಂದು<br>
-      <b>ಭಕ್ತರಿಗೆ ಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರು ಅನುಗ್ರಹ ಮಾಡಿದ ದಿನ</b><br>
-      ಕಲ್ಪತರು ಮತ್ತು ಹೊಸವರ್ಷದ ಶುಭಾಶಯಗಳು<br>
-      ಚಿನ್ವತ ( ಸುನಿಲ್ )
-    </div>
-  </div>
-
-  <div class="web-links">
-    <h3>✦ ನಮ್ಮ ವೆಬ್‌ಪೇಜ್‌ಗಳು ✦</h3>
-
-    <a href="https://ramana-drab.vercel.app/"
-       target="_blank" rel="noopener noreferrer">
-       ಶ್ರೀ ರಮಣ ಮಹರ್ಷಿ
-    </a>
-
-    <a href="https://adamsrobertkannada.vercel.app/"
-       target="_blank" rel="noopener noreferrer">
-       ರಾಬರ್ಟ್ ಆಡಮ್ಸ್
-    </a>
-
-    <a href="https://sri-nudi.vercel.app/"
-       target="_blank" rel="noopener noreferrer">
-       ಶ್ರೀ ನುಡಿ
-    </a>
-
-    <div class="share-box">
-      <a class="share-btn wa" id="waShareBtn" href="#" target="_blank" rel="noopener noreferrer">
-        🟢 WhatsApp
-      </a>
-
-      <a class="share-btn fb" id="fbShareBtn" href="#" target="_blank" rel="noopener noreferrer">
-        🔵 Facebook
-      </a>
-
-      <button type="button" class="share-btn ig" id="igShareBtn">
-        📸 Instagram
-      </button>
-
-      <button type="button" class="share-btn native" id="nativeShareBtn">
-        📤 Share
-      </button>
-    </div>
-  </div>
-
-</div>
-
-<script>
-const shareUrl = window.location.href;
-const shareText = "ಕಲ್ಪತರು ದಿನ - 1-1-2027\nಶ್ರೀ ರಾಮಕೃಷ್ಣ ಪರಮಹಂಸರ ಅನುಗ್ರಹ — ಚಿನ್ವತ (ಸುನಿಲ್)";
-
-document.getElementById("waShareBtn").href =
-  "https://wa.me/?text=" + encodeURIComponent(shareText + "\n" + shareUrl);
-
-document.getElementById("fbShareBtn").href =
-  "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(shareUrl);
-
-document.getElementById("igShareBtn").addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(shareUrl);
-  } catch (e) {}
-  alert("ಲಿಂಕ್ ಕಾಪಿ ಆಗಿದೆ! Instagram ತೆರೆದು Story ಅಥವಾ DM ನಲ್ಲಿ Paste ಮಾಡಿ.");
-  window.open("https://www.instagram.com/", "_blank", "noopener,noreferrer");
-});
-
-document.getElementById("nativeShareBtn").addEventListener("click", async () => {
-  if (navigator.share) {
-    try {
-      await navigator.share({
-        title: document.title,
-        text: shareText,
-        url: shareUrl
-      });
-      return;
-    } catch (e) {}
-  }
-  try {
-    await navigator.clipboard.writeText(shareUrl);
-    alert("ಲಿಂಕ್ ಕಾಪಿ ಆಗಿದೆ!");
-  } catch (e) {
-    prompt("ಈ ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಿ:", shareUrl);
-  }
-});
-</script>
-</body>
-</html>
+  <!-- ನಿಮ್ಮ ಮೂಲ ಫೋಟೋವನ್ನು ಕೆಳಗಿನ src ನಲ್ಲಿ ಹಾಗೆಯೇ ಉಳಿಸಿ -->
+  <img class="photo" src="data:image/jpeg;base64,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
